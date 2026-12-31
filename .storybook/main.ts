@@ -11,6 +11,7 @@ const config: StorybookConfig = {
       options: { mdxPluginOptions: { mdxCompileOptions: { remarkPlugins: [remarkGfm] } } },
     },
     '@storybook/addon-a11y',
+    '@storybook/addon-vitest',
   ],
   storySorts: [
     ['Bienvenida', 'Fundamentos', ['Colores', 'Tipografía', 'Espaciado', 'Radios'], 'Componentes'],

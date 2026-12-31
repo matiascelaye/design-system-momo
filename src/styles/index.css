@@ -1,2 +1,4 @@
-@import 'tailwindcss';
+/* Tailwind solo mira los componentes: así no suma clases de la documentación. */
+@import 'tailwindcss' source('../components');
 @import './tokens.css';
+@source not '../components/**/*.stories.tsx';

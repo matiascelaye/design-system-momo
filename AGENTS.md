@@ -20,6 +20,13 @@ El código es la fuente de verdad; Storybook lo documenta y Figma lo refleja.
 - Verificá el resultado en los dos temas.
 - Explicá los cambios en español y en lenguaje simple: quien revisa es diseñador.
 
+## Componentes
+
+- Antes de usar uno, leé su contrato: `src/components/<Nombre>/<Nombre>.contract.md`.
+- No aceptan `className` ni `style`. La posición y los márgenes los define el contenedor.
+- Cada componente incluye contrato, código, historias, guía (`.mdx`) y pruebas. Tomá `Button` como modelo.
+- Si cambia una propiedad o un estado, actualizá primero el contrato.
+
 ## Tokens
 
 - Un token de componente apunta a uno semántico, y uno semántico a un primitivo. Sin saltos ni valores directos.
@@ -36,6 +43,7 @@ El código es la fuente de verdad; Storybook lo documenta y Figma lo refleja.
 - `npm run storybook`: abre Storybook en http://localhost:6006
 - `npm run tokens`: genera el CSS desde `tokens/` y valida los niveles
 - `npm run check:contrast`: verifica el contraste de `tokens/contrast-pairs.json`
+- `npm test`: prueba comportamiento y accesibilidad en los dos temas (necesita Google Chrome)
 - `npm run typecheck`: revisa los tipos
 - `npm run build`: genera la librería
 - `npm run build-storybook`: genera Storybook como sitio estático

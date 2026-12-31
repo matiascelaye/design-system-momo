@@ -1,0 +1,42 @@
+import { Canvas, Controls, Markdown, Meta } from '@storybook/addon-docs/blocks';
+import contract from './Button.contract.md?raw';
+import * as ButtonStories from './Button.stories';
+
+<Meta of={ButtonStories} name="Guía" />
+
+<Markdown>{contract}</Markdown>
+
+## Probar
+
+<Canvas of={ButtonStories.Playground} />
+<Controls of={ButtonStories.Playground} />
+
+## Variantes
+
+- **Primary**: la acción más importante. Una sola por pantalla o sección.
+- **Secondary**: acciones alternativas o de menor peso.
+- **Destructive**: acciones que borran o no se pueden deshacer. Conviene pedir confirmación.
+
+<Canvas of={ButtonStories.Variants} />
+
+## Tamaños
+
+Usá `md` en general y `sm` en espacios reducidos, como filas de tablas.
+
+<Canvas of={ButtonStories.Sizes} />
+
+## Con ícono
+
+<Canvas of={ButtonStories.WithIcon} />
+
+## Estados
+
+De izquierda a derecha: normal, deshabilitado y cargando. Para ver el hover pasá el cursor; para ver el foco, usá la tecla Tab.
+
+<Canvas of={ButtonStories.States} />
+
+## Textos
+
+- Empezá con un verbo que diga qué va a pasar: "Agregar al carrito", no "Aceptar".
+- Escribí en minúsculas, salvo la primera letra.
+- Usá entre una y tres palabras.

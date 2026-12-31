@@ -13,7 +13,7 @@ Design System para e-commerce que cubre dos superficies sobre una base común:
 
 ## Estado
 
-Base del proyecto y tokens listos. Todavía no hay componentes.
+Base del proyecto, tokens y primer componente (Button) listos.
 
 ## Ver en local
 
@@ -25,6 +25,14 @@ npm run storybook
 ```
 
 Storybook se abre en http://localhost:6006.
+
+## Probar
+
+```bash
+npm test
+```
+
+Abre cada historia de Storybook en Chrome, en los dos temas, y revisa comportamiento y accesibilidad. Necesita Google Chrome instalado.
 
 ## Cambiar un token
 
