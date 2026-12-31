@@ -28,7 +28,7 @@ jobs:
       - name: Tokens generados al día
         run: |
           npm run tokens
-          git diff --exit-code -- src/styles || {
+          git diff --exit-code -- src/styles figma || {
             echo "::error::Los archivos generados no coinciden con tokens/. Corré 'npm run tokens' y subí el resultado."
             exit 1
           }

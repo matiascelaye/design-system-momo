@@ -13,7 +13,7 @@ Design System para e-commerce que cubre dos superficies sobre una base común:
 
 ## Estado
 
-Base del proyecto, tokens y primer componente (Button) listos.
+Base del proyecto, tokens y primer componente (Button) listos, en código, Storybook y Figma.
 
 ## Storybook publicado
 
@@ -56,7 +56,16 @@ GitHub revisa cada pull request:
 3. Corré `npm run check:contrast` si cambiaste un color.
 4. Revisá el resultado en Storybook, en los dos temas.
 
-`src/styles/tokens.css` y `src/styles/tokens.json` se generan solos: no se editan.
+`src/styles/tokens.css`, `src/styles/tokens.json` y `figma/sync-variables.js` se generan solos: no se editan.
+
+## Llevar los cambios a Figma
+
+`npm run tokens` también genera `figma/sync-variables.js`. Ese script se corre en el archivo de Figma, por ejemplo con un agente conectado al MCP de Figma, y:
+
+- crea las variables que faltan y actualiza las que cambiaron;
+- informa las que están en Figma y no en el código, sin borrarlas.
+
+El Button de Figma está vinculado a las variables, así que toma los valores nuevos solo. `figma/build-button.js` lo crea desde cero.
 
 ## Tipografía
 
@@ -69,6 +78,7 @@ El sistema usa Inter, pero no incluye la fuente: cada producto tiene que cargarl
   - `semantic/shared.json`: usos comunes a los dos temas, como los colores
   - `semantic/store.json` y `semantic/admin.json`: lo que cambia en cada tema
   - `component/`: tokens de cada componente
+- `figma/`: scripts que llevan los tokens y el Button a Figma
 - `src/`: componentes, estilos y páginas de documentación
 - `.storybook/`: configuración de Storybook
 - `docs/decisions/`: decisiones importantes y sus motivos

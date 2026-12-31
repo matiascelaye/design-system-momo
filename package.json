@@ -25,7 +25,7 @@
     "build": "npm run tokens && vite build && tsc -p tsconfig.build.json",
     "build-storybook": "npm run tokens && storybook build",
     "typecheck": "tsc --noEmit",
-    "tokens": "node scripts/build-tokens.mjs",
+    "tokens": "node scripts/build-tokens.mjs && node scripts/build-figma.mjs",
     "check:contrast": "npm run tokens && node scripts/check-contrast.mjs",
     "test": "npm run tokens && vitest run",
     "check:hardcoded": "npm run tokens && node scripts/check-hardcoded.mjs"

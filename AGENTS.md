@@ -8,7 +8,7 @@ El código es la fuente de verdad; Storybook lo documenta y Figma lo refleja.
 - Escribir colores, medidas, radios o tipografías a mano en un componente. Usá tokens.
 - Usar un token primitivo directamente en un componente. Usá uno de componente.
 - Inventar propiedades, variantes o tokens. Si falta algo, proponelo y esperá aprobación.
-- Editar archivos generados, como `dist/` o el CSS de tokens.
+- Editar archivos generados: `dist/`, `src/styles/tokens.*` y `figma/sync-variables.js`.
 - Crear un componente distinto para cada tema. El componente es uno; cambian los tokens.
 - Hacer commits directos a `main` o aprobar tu propio pull request.
 
@@ -33,6 +33,13 @@ El código es la fuente de verdad; Storybook lo documenta y Figma lo refleja.
 - Lo común a los dos temas va en `tokens/semantic/shared.json`. Lo que cambia va en `store.json` y `admin.json`, con los mismos nombres en ambos.
 - Al agregar un color de texto o de control, sumá su par a `tokens/contrast-pairs.json`.
 - El tema se activa con `data-theme="store"` o `data-theme="admin"`. Sin atributo, se usa `store`.
+
+## Figma
+
+- Nunca cambies en Figma algo que no esté primero en el código.
+- Las variables se actualizan con `figma/sync-variables.js`. No las edites a mano.
+- Hay tres colecciones: `Primitives`, `Store` y `Admin`. Para diseñar se usan las semánticas; las primitivas y las de componente están ocultas en los selectores.
+- `state` existe solo en Figma. En código, `disabled` y `loading` son propiedades.
 
 ## Nombres
 
