@@ -1,0 +1,92 @@
+# Revisa cada pull request. Al llegar a main, además publica Storybook.
+name: Controles
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  tokens-y-codigo:
+    name: Tokens y código
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Tokens generados al día
+        run: |
+          npm run tokens
+          git diff --exit-code -- src/styles || {
+            echo "::error::Los archivos generados no coinciden con tokens/. Corré 'npm run tokens' y subí el resultado."
+            exit 1
+          }
+      - name: Contraste
+        if: ${{ !cancelled() }}
+        run: npm run check:contrast
+      - name: Valores escritos a mano
+        if: ${{ !cancelled() }}
+        run: npm run check:hardcoded
+      - name: Tipos
+        if: ${{ !cancelled() }}
+        run: npm run typecheck
+      - name: Build de la librería
+        if: ${{ !cancelled() }}
+        run: npm run build
+
+  pruebas:
+    name: Pruebas en los dos temas
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+  storybook:
+    name: Storybook
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build-storybook
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: storybook-static
+
+  publicar:
+    name: Publicar Storybook
+    if: github.ref == 'refs/heads/main'
+    needs: [tokens-y-codigo, pruebas, storybook]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

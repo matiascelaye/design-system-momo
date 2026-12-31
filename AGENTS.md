@@ -43,6 +43,7 @@ El código es la fuente de verdad; Storybook lo documenta y Figma lo refleja.
 - `npm run storybook`: abre Storybook en http://localhost:6006
 - `npm run tokens`: genera el CSS desde `tokens/` y valida los niveles
 - `npm run check:contrast`: verifica el contraste de `tokens/contrast-pairs.json`
+- `npm run check:hardcoded`: busca colores y medidas escritos a mano en los componentes
 - `npm test`: prueba comportamiento y accesibilidad en los dos temas (necesita Google Chrome)
 - `npm run typecheck`: revisa los tipos
 - `npm run build`: genera la librería
