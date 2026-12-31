@@ -6,7 +6,7 @@ El código es la fuente de verdad; Storybook lo documenta y Figma lo refleja.
 ## Nunca
 
 - Escribir colores, medidas, radios o tipografías a mano en un componente. Usá tokens.
-- Usar un token primitivo directamente en un componente. Usá de componente.
+- Usar un token primitivo directamente en un componente. Usá uno de componente.
 - Inventar propiedades, variantes o tokens. Si falta algo, proponelo y esperá aprobación.
 - Editar archivos generados, como `dist/` o el CSS de tokens.
 - Crear un componente distinto para cada tema. El componente es uno; cambian los tokens.
@@ -20,6 +20,13 @@ El código es la fuente de verdad; Storybook lo documenta y Figma lo refleja.
 - Verificá el resultado en los dos temas.
 - Explicá los cambios en español y en lenguaje simple: quien revisa es diseñador.
 
+## Tokens
+
+- Un token de componente apunta a uno semántico, y uno semántico a un primitivo. Sin saltos ni valores directos.
+- Lo común a los dos temas va en `tokens/semantic/shared.json`. Lo que cambia va en `store.json` y `admin.json`, con los mismos nombres en ambos.
+- Al agregar un color de texto o de control, sumá su par a `tokens/contrast-pairs.json`.
+- El tema se activa con `data-theme="store"` o `data-theme="admin"`. Sin atributo, se usa `store`.
+
 ## Nombres
 
 - Código, propiedades y tokens en inglés. Documentación en español.
@@ -27,6 +34,8 @@ El código es la fuente de verdad; Storybook lo documenta y Figma lo refleja.
 ## Comandos
 
 - `npm run storybook`: abre Storybook en http://localhost:6006
+- `npm run tokens`: genera el CSS desde `tokens/` y valida los niveles
+- `npm run check:contrast`: verifica el contraste de `tokens/contrast-pairs.json`
 - `npm run typecheck`: revisa los tipos
 - `npm run build`: genera la librería
 - `npm run build-storybook`: genera Storybook como sitio estático

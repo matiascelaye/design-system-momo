@@ -1,0 +1,133 @@
+{
+  "color": {
+    "$type": "color",
+    "background": {
+      "page": {
+        "$value": "{primitive.color.neutral.0}",
+        "$description": "Fondo general de la página"
+      }
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "control": {
+      "sm": {
+        "$value": "{primitive.size.40}",
+        "$description": "Alto de controles chicos"
+      },
+      "md": {
+        "$value": "{primitive.size.48}",
+        "$description": "Alto de controles medianos"
+      }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "control": {
+      "sm": {
+        "$value": "{primitive.space.16}",
+        "$description": "Margen interno lateral de controles chicos"
+      },
+      "md": {
+        "$value": "{primitive.space.24}",
+        "$description": "Margen interno lateral de controles medianos"
+      },
+      "gap": {
+        "$value": "{primitive.space.8}",
+        "$description": "Separación entre ícono y texto"
+      }
+    },
+    "stack": {
+      "sm": {
+        "$value": "{primitive.space.12}",
+        "$description": "Entre elementos muy relacionados"
+      },
+      "md": {
+        "$value": "{primitive.space.24}",
+        "$description": "Entre elementos de un grupo"
+      },
+      "lg": {
+        "$value": "{primitive.space.64}",
+        "$description": "Entre secciones"
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "control": {
+      "$value": "{primitive.radius.12}",
+      "$description": "Esquinas de botones y campos"
+    },
+    "surface": {
+      "$value": "{primitive.radius.16}",
+      "$description": "Esquinas de tarjetas y paneles"
+    }
+  },
+  "text": {
+    "$type": "dimension",
+    "body": {
+      "size": {
+        "$value": "{primitive.font-size.16}",
+        "$description": "Texto corrido: tamaño"
+      },
+      "line-height": {
+        "$value": "{primitive.line-height.24}",
+        "$description": "Texto corrido: interlineado"
+      }
+    },
+    "label": {
+      "sm": {
+        "size": {
+          "$value": "{primitive.font-size.14}",
+          "$description": "Controles chicos: tamaño"
+        },
+        "line-height": {
+          "$value": "{primitive.line-height.20}",
+          "$description": "Controles chicos: interlineado"
+        }
+      },
+      "md": {
+        "size": {
+          "$value": "{primitive.font-size.16}",
+          "$description": "Controles medianos: tamaño"
+        },
+        "line-height": {
+          "$value": "{primitive.line-height.24}",
+          "$description": "Controles medianos: interlineado"
+        }
+      }
+    },
+    "heading": {
+      "sm": {
+        "size": {
+          "$value": "{primitive.font-size.20}",
+          "$description": "Título chico: tamaño"
+        },
+        "line-height": {
+          "$value": "{primitive.line-height.28}",
+          "$description": "Título chico: interlineado"
+        }
+      },
+      "md": {
+        "size": {
+          "$value": "{primitive.font-size.32}",
+          "$description": "Título mediano: tamaño"
+        },
+        "line-height": {
+          "$value": "{primitive.line-height.40}",
+          "$description": "Título mediano: interlineado"
+        }
+      },
+      "lg": {
+        "size": {
+          "$value": "{primitive.font-size.48}",
+          "$description": "Título grande: tamaño"
+        },
+        "line-height": {
+          "$value": "{primitive.line-height.56}",
+          "$description": "Título grande: interlineado"
+        }
+      }
+    }
+  }
+}

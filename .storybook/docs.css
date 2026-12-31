@@ -3,3 +3,26 @@
 .sbdocs-content ol {
   list-style: decimal;
 }
+
+/* Marco que aplica el tema elegido en la barra de Storybook. */
+.momo-preview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
+  min-height: 100vh;
+}
+
+.momo-preview-theme {
+  min-width: 0;
+  padding: var(--momo-space-stack-md);
+  background: var(--momo-color-background-page);
+  color: var(--momo-color-text-default);
+  font-family: var(--momo-font-family-default);
+  font-size: var(--momo-text-body-size);
+  line-height: var(--momo-text-body-line-height);
+}
+
+.momo-preview-label {
+  margin-bottom: var(--momo-space-stack-md);
+  color: var(--momo-color-text-muted);
+  font-weight: var(--momo-font-weight-label);
+}

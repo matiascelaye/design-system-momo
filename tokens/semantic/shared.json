@@ -1,0 +1,124 @@
+{
+  "color": {
+    "$type": "color",
+    "background": {
+      "surface": {
+        "$value": "{primitive.color.neutral.0}",
+        "$description": "Fondo de tarjetas, paneles y formularios"
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{primitive.color.neutral.900}",
+        "$description": "Texto principal"
+      },
+      "muted": {
+        "$value": "{primitive.color.neutral.600}",
+        "$description": "Texto secundario o de ayuda"
+      },
+      "disabled": {
+        "$value": "{primitive.color.neutral.400}",
+        "$description": "Texto de elementos deshabilitados"
+      },
+      "danger": {
+        "$value": "{primitive.color.red.700}",
+        "$description": "Mensajes de error"
+      },
+      "on-primary": {
+        "$value": "{primitive.color.neutral.0}",
+        "$description": "Texto sobre la acción principal"
+      },
+      "on-danger": {
+        "$value": "{primitive.color.neutral.0}",
+        "$description": "Texto sobre la acción destructiva"
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{primitive.color.neutral.200}",
+        "$description": "Separadores y bordes decorativos"
+      },
+      "strong": {
+        "$value": "{primitive.color.neutral.500}",
+        "$description": "Bordes de controles interactivos"
+      },
+      "focus": {
+        "$value": "{primitive.color.accent.600}",
+        "$description": "Anillo de foco del teclado"
+      }
+    },
+    "action": {
+      "primary": {
+        "default": {
+          "$value": "{primitive.color.accent.600}",
+          "$description": "Fondo de la acción principal"
+        },
+        "hover": {
+          "$value": "{primitive.color.accent.700}",
+          "$description": "Acción principal con el cursor encima"
+        }
+      },
+      "secondary": {
+        "default": {
+          "$value": "{primitive.color.neutral.0}",
+          "$description": "Fondo de la acción secundaria"
+        },
+        "hover": {
+          "$value": "{primitive.color.neutral.100}",
+          "$description": "Acción secundaria con el cursor encima"
+        }
+      },
+      "danger": {
+        "default": {
+          "$value": "{primitive.color.red.600}",
+          "$description": "Fondo de una acción destructiva"
+        },
+        "hover": {
+          "$value": "{primitive.color.red.700}",
+          "$description": "Acción destructiva con el cursor encima"
+        }
+      },
+      "disabled": {
+        "$value": "{primitive.color.neutral.100}",
+        "$description": "Fondo de una acción deshabilitada"
+      }
+    }
+  },
+  "border": {
+    "$type": "dimension",
+    "width": {
+      "default": {
+        "$value": "{primitive.border.1}",
+        "$description": "Grosor de borde habitual"
+      },
+      "focus": {
+        "$value": "{primitive.border.2}",
+        "$description": "Grosor del anillo de foco"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "default": {
+        "$type": "fontFamily",
+        "$value": "{primitive.font-family.sans}",
+        "$description": "Tipografía de toda la interfaz"
+      }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "body": {
+        "$value": "{primitive.font-weight.regular}",
+        "$description": "Texto corrido"
+      },
+      "label": {
+        "$value": "{primitive.font-weight.medium}",
+        "$description": "Botones y etiquetas"
+      },
+      "heading": {
+        "$value": "{primitive.font-weight.bold}",
+        "$description": "Títulos"
+      }
+    }
+  }
+}
