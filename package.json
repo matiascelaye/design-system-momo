@@ -21,16 +21,19 @@
     "./styles.css": "./dist/styles.css"
   },
   "scripts": {
-    "storybook": "storybook dev -p 6006",
-    "build": "vite build && tsc -p tsconfig.build.json",
-    "build-storybook": "storybook build",
-    "typecheck": "tsc --noEmit"
+    "storybook": "npm run tokens && storybook dev -p 6006",
+    "build": "npm run tokens && vite build && tsc -p tsconfig.build.json",
+    "build-storybook": "npm run tokens && storybook build",
+    "typecheck": "tsc --noEmit",
+    "tokens": "node scripts/build-tokens.mjs",
+    "check:contrast": "npm run tokens && node scripts/check-contrast.mjs"
   },
   "peerDependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@fontsource-variable/inter": "^6.0.2",
     "@storybook/addon-a11y": "^11.1.2",
     "@storybook/addon-docs": "^11.1.2",
     "@storybook/react-vite": "^11.1.2",
@@ -42,6 +45,7 @@
     "react-dom": "^19.3.1",
     "remark-gfm": "^4.0.1",
     "storybook": "^11.1.2",
+    "style-dictionary": "^5.8.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"

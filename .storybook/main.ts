@@ -12,6 +12,9 @@ const config: StorybookConfig = {
     },
     '@storybook/addon-a11y',
   ],
+  storySorts: [
+    ['Bienvenida', 'Fundamentos', ['Colores', 'Tipografía', 'Espaciado', 'Radios'], 'Componentes'],
+  ],
 };
 
 export default config;

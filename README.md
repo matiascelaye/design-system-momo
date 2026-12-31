@@ -13,7 +13,7 @@ Design System para e-commerce que cubre dos superficies sobre una base común:
 
 ## Estado
 
-Base del proyecto lista. Todavía no hay tokens ni componentes.
+Base del proyecto y tokens listos. Todavía no hay componentes.
 
 ## Ver en local
 
@@ -26,8 +26,26 @@ npm run storybook
 
 Storybook se abre en http://localhost:6006.
 
+## Cambiar un token
+
+1. Editá el valor en `tokens/`. Los tamaños se escriben en px, como en Figma.
+2. Corré `npm run tokens`. Si algo no respeta las reglas, el comando lo indica.
+3. Corré `npm run check:contrast` si cambiaste un color.
+4. Revisá el resultado en Storybook, en los dos temas.
+
+`src/styles/tokens.css` y `src/styles/tokens.json` se generan solos: no se editan.
+
+## Tipografía
+
+El sistema usa Inter, pero no incluye la fuente: cada producto tiene que cargarla. Si falta, se usa la del sistema operativo.
+
 ## Cómo está organizado
 
+- `tokens/`: valores del sistema, en JSON
+  - `primitives.json`: paleta, medidas y tipografía
+  - `semantic/shared.json`: usos comunes a los dos temas, como los colores
+  - `semantic/store.json` y `semantic/admin.json`: lo que cambia en cada tema
+  - `component/`: tokens de cada componente
 - `src/`: componentes, estilos y páginas de documentación
 - `.storybook/`: configuración de Storybook
 - `docs/decisions/`: decisiones importantes y sus motivos

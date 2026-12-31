@@ -1,0 +1,17 @@
+/* Estilos de las páginas de fundamentos. No forman parte de la librería. */
+.fd-section { margin-bottom: var(--momo-space-stack-lg); }
+.fd-section h2 {
+  margin-bottom: var(--momo-space-stack-sm);
+  font-size: var(--momo-text-heading-sm-size);
+  line-height: var(--momo-text-heading-sm-line-height);
+  font-weight: var(--momo-font-weight-heading);
+}
+.fd-ramp { display: grid; grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr)); gap: var(--momo-space-stack-sm); }
+.fd-list { display: grid; gap: var(--momo-space-stack-sm); }
+.fd-row { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: var(--momo-space-stack-md); align-items: center; }
+.fd-swatch { height: 3rem; border: 1px solid var(--momo-color-border-default); border-radius: var(--momo-radius-control); }
+.fd-bar { height: 1rem; background: var(--momo-color-action-primary-default); }
+.fd-corner { width: 4rem; height: 4rem; border: 2px solid var(--momo-color-border-strong); background: var(--momo-color-background-surface); }
+.fd-name { font-weight: var(--momo-font-weight-label); overflow-wrap: anywhere; }
+.fd-meta { color: var(--momo-color-text-muted); overflow-wrap: anywhere; }
+.fd-type { overflow-wrap: anywhere; }

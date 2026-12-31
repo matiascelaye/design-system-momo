@@ -1,0 +1,22 @@
+{
+  "text": [
+    ["color.text.default", "color.background.page"],
+    ["color.text.default", "color.background.surface"],
+    ["color.text.muted", "color.background.page"],
+    ["color.text.muted", "color.background.surface"],
+    ["color.text.danger", "color.background.page"],
+    ["color.text.danger", "color.background.surface"],
+    ["button.primary.text.default", "button.primary.background.default"],
+    ["button.primary.text.default", "button.primary.background.hover"],
+    ["button.secondary.text.default", "button.secondary.background.default"],
+    ["button.secondary.text.default", "button.secondary.background.hover"],
+    ["button.destructive.text.default", "button.destructive.background.default"],
+    ["button.destructive.text.default", "button.destructive.background.hover"]
+  ],
+  "ui": [
+    ["color.border.strong", "color.background.page"],
+    ["color.border.strong", "color.background.surface"],
+    ["button.focus.color", "color.background.page"],
+    ["button.focus.color", "color.background.surface"]
+  ]
+}
