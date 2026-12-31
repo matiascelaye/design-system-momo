@@ -13,7 +13,7 @@ La tienda y el admin comparten los colores, pero no los tamaños, espacios, radi
 - Los componentes usan únicamente tokens de componente.
 - `npm run tokens` falla si un token se salta un nivel o falta en un tema.
 - Los valores se escriben como texto simple (`#5440E0`, `16px`), con la estructura `$value` y `$type` de DTCG.
-- El acento provisorio es un azul violáceo.
+- El acento es provisorio. Empezó como azul violáceo y en la versión 0.2.0 pasó a verde azulado.
 
 ## Consecuencias
 

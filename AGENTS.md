@@ -14,10 +14,11 @@ El código es la fuente de verdad; Storybook lo documenta y Figma lo refleja.
 
 ## Siempre
 
+- Para armar una pantalla, seguí `CONTRIBUTING.md`. Para cambiar el sistema, `docs/como-actualizar.md`.
 - Leé `docs/decisions/` antes de proponer un cambio de estructura.
 - Definí el contrato del componente (propiedades, valores y estados) antes de programarlo.
 - Cumplí WCAG 2.2 AA: contraste, foco visible y uso completo con teclado.
-- Verificá el resultado en los dos temas.
+- Verificá los componentes en los dos temas, y cada pantalla en el suyo.
 - Explicá los cambios en español y en lenguaje simple: quien revisa es diseñador.
 
 ## Componentes

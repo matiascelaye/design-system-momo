@@ -1,10 +1,11 @@
 // Corre dentro de Figma (Plugin API). Crea el Button de un tema, vinculado a sus variables.
 // Cambiar THEME a 'Admin' para el otro tema. No hace nada si ese Button ya existe.
 const THEME = 'Store';
-const VARIANTS = ['primary', 'secondary', 'destructive'];
+const VARIANTS = ['primary', 'secondary', 'ghost', 'destructive'];
 const SIZES = ['md', 'sm'];
 const STATES = ['default', 'hover', 'focus', 'disabled', 'loading'];
-const LABELS = { primary: 'Agregar al carrito', secondary: 'Ver detalle', destructive: 'Eliminar producto' };
+// Figma admite un solo texto por defecto para todas las variantes: conviene que sea neutro.
+const LABEL = 'Botón';
 
 const page = figma.root.children.find((p) => p.name === 'Componentes');
 await figma.setCurrentPageAsync(page);
@@ -65,7 +66,7 @@ for (const variant of VARIANTS) {
       const label = figma.createText();
       label.name = 'children';
       label.fontName = { family: 'Inter', style: 'Medium' };
-      label.characters = LABELS[variant];
+      label.characters = LABEL;
       label.setBoundVariable('fontFamily', token('font-family'));
       label.setBoundVariable('fontWeight', token('font-weight'));
       label.setBoundVariable('fontSize', token(`${size}/font-size`));
@@ -73,7 +74,7 @@ for (const variant of VARIANTS) {
       label.fills = [paint(textColor)];
       button.appendChild(label);
       if (state === 'loading') label.opacity = 0;
-      const key = button.addComponentProperty('children', 'TEXT', LABELS[variant]);
+      const key = button.addComponentProperty('children', 'TEXT', LABEL);
       label.componentPropertyReferences = { characters: key };
 
       if (state === 'loading') {
@@ -142,7 +143,7 @@ const page_ = [...variables.values()].find((v) => v.name === 'color/background/p
 set.fills = [figma.variables.setBoundVariableForPaint({ type: 'SOLID', color: { r: 1, g: 1, b: 1 } }, 'color', page_)];
 set.description = [
   'Ejecuta una acción: guardar, comprar, eliminar. Para ir a otra página se usa un enlace.',
-  'primary: la acción más importante, una por sección. secondary: acciones alternativas. destructive: borrar o acciones sin vuelta atrás.',
+  'primary: la acción más importante, una por sección. secondary: acciones alternativas. ghost: acciones de apoyo. destructive: borrar o acciones sin vuelta atrás.',
   'state es solo de Figma. En código, disabled y loading son propiedades; hover y focus ocurren solos.',
   'Fuente de verdad: src/components/Button en el repositorio design-system-momo.',
 ].join('\n');

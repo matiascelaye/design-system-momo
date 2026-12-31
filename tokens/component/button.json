@@ -34,6 +34,23 @@
         "disabled": { "$value": "{color.border.default}" }
       }
     },
+    "ghost": {
+      "$type": "color",
+      "background": {
+        "default": { "$value": "{color.action.ghost.default}" },
+        "hover": { "$value": "{color.action.ghost.hover}" },
+        "disabled": { "$value": "{color.action.ghost.default}" }
+      },
+      "text": {
+        "default": { "$value": "{color.text.default}" },
+        "disabled": { "$value": "{color.text.disabled}" }
+      },
+      "border": {
+        "default": { "$value": "{color.action.ghost.default}" },
+        "hover": { "$value": "{color.action.ghost.hover}" },
+        "disabled": { "$value": "{color.action.ghost.default}" }
+      }
+    },
     "destructive": {
       "$type": "color",
       "background": {

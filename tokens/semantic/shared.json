@@ -68,6 +68,16 @@
           "$description": "Acción secundaria con el cursor encima"
         }
       },
+      "ghost": {
+        "default": {
+          "$value": "{primitive.color.transparent}",
+          "$description": "Fondo de la acción de menor peso: deja ver lo que hay detrás"
+        },
+        "hover": {
+          "$value": "{primitive.color.neutral.100}",
+          "$description": "Acción de menor peso con el cursor encima"
+        }
+      },
       "danger": {
         "default": {
           "$value": "{primitive.color.red.600}",

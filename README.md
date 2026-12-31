@@ -49,23 +49,13 @@ GitHub revisa cada pull request:
 - Los componentes no tienen colores ni medidas escritos a mano.
 - Pasan los tipos, las pruebas y los builds.
 
-## Cambiar un token
+## Usarlo y cambiarlo
 
-1. Editá el valor en `tokens/`. Los tamaños se escriben en px, como en Figma.
-2. Corré `npm run tokens`. Si algo no respeta las reglas, el comando lo indica.
-3. Corré `npm run check:contrast` si cambiaste un color.
-4. Revisá el resultado en Storybook, en los dos temas.
+- [Cómo colaborar](CONTRIBUTING.md): armar pantallas en código o en Figma
+- [Cómo actualizar](docs/como-actualizar.md): cambiar un token, sumar una variante y llevarlo a Figma
+- [Registro de cambios](CHANGELOG.md)
 
-`src/styles/tokens.css`, `src/styles/tokens.json` y `figma/sync-variables.js` se generan solos: no se editan.
-
-## Llevar los cambios a Figma
-
-`npm run tokens` también genera `figma/sync-variables.js`. Ese script se corre en el archivo de Figma, por ejemplo con un agente conectado al MCP de Figma, y:
-
-- crea las variables que faltan y actualiza las que cambiaron;
-- informa las que están en Figma y no en el código, sin borrarlas.
-
-El Button de Figma está vinculado a las variables, así que toma los valores nuevos solo. `figma/build-button.js` lo crea desde cero.
+Los archivos `src/styles/tokens.css`, `src/styles/tokens.json` y `figma/sync-variables.js` se generan con `npm run tokens`: no se editan.
 
 ## Tipografía
 

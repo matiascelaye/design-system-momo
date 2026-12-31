@@ -1,6 +1,6 @@
 import type { ComponentProps, MouseEvent, ReactNode } from 'react';
 
-export type ButtonVariant = 'primary' | 'secondary' | 'destructive';
+export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'destructive';
 export type ButtonSize = 'sm' | 'md';
 
 export type ButtonProps = Omit<
@@ -53,6 +53,16 @@ const variants: Record<ButtonVariant, string> = {
     'disabled:bg-(--momo-button-secondary-background-disabled)',
     'disabled:text-(color:--momo-button-secondary-text-disabled)',
     'disabled:border-(color:--momo-button-secondary-border-disabled)',
+  ].join(' '),
+  ghost: [
+    'bg-(--momo-button-ghost-background-default)',
+    'text-(color:--momo-button-ghost-text-default)',
+    'border-(color:--momo-button-ghost-border-default)',
+    'enabled:not-aria-busy:hover:bg-(--momo-button-ghost-background-hover)',
+    'enabled:not-aria-busy:hover:border-(color:--momo-button-ghost-border-hover)',
+    'disabled:bg-(--momo-button-ghost-background-disabled)',
+    'disabled:text-(color:--momo-button-ghost-text-disabled)',
+    'disabled:border-(color:--momo-button-ghost-border-disabled)',
   ].join(' '),
   destructive: [
     'bg-(--momo-button-destructive-background-default)',
