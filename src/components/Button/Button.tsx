@@ -35,7 +35,7 @@ const base = [
 // "enabled:not-aria-busy:hover" evita el cambio de color cuando no se puede usar.
 const variants: Record<ButtonVariant, string> = {
   primary: [
-    'bg-(--momo-button-primary-background-default)',
+    'bg-[#5440E0]',
     'text-(color:--momo-button-primary-text-default)',
     'border-(color:--momo-button-primary-border-default)',
     'enabled:not-aria-busy:hover:bg-(--momo-button-primary-background-hover)',
