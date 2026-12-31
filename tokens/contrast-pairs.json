@@ -10,6 +10,8 @@
     ["button.primary.text.default", "button.primary.background.hover"],
     ["button.secondary.text.default", "button.secondary.background.default"],
     ["button.secondary.text.default", "button.secondary.background.hover"],
+    ["button.tonal.text.default", "button.tonal.background.default"],
+    ["button.tonal.text.default", "button.tonal.background.hover"],
     ["button.ghost.text.default", "color.background.page"],
     ["button.ghost.text.default", "color.background.surface"],
     ["button.ghost.text.default", "button.ghost.background.hover"],
@@ -17,6 +19,8 @@
     ["button.destructive.text.default", "button.destructive.background.hover"]
   ],
   "ui": [
+    ["button.secondary.border.default", "color.background.page"],
+    ["button.secondary.border.default", "color.background.surface"],
     ["color.border.strong", "color.background.page"],
     ["color.border.strong", "color.background.surface"],
     ["button.focus.color", "color.background.page"],

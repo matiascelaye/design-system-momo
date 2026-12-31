@@ -24,9 +24,17 @@
         "$value": "{primitive.color.red.700}",
         "$description": "Mensajes de error"
       },
+      "accent": {
+        "$value": "{primitive.color.accent.600}",
+        "$description": "Texto de acciones en el color de marca"
+      },
       "on-primary": {
         "$value": "{primitive.color.neutral.0}",
         "$description": "Texto sobre la acción principal"
+      },
+      "on-tonal": {
+        "$value": "{primitive.color.accent.700}",
+        "$description": "Texto sobre la acción tonal"
       },
       "on-danger": {
         "$value": "{primitive.color.neutral.0}",
@@ -41,6 +49,10 @@
       "strong": {
         "$value": "{primitive.color.neutral.500}",
         "$description": "Bordes de controles interactivos"
+      },
+      "accent": {
+        "$value": "{primitive.color.accent.600}",
+        "$description": "Borde de acciones en el color de marca"
       },
       "focus": {
         "$value": "{primitive.color.accent.600}",
@@ -64,8 +76,18 @@
           "$description": "Fondo de la acción secundaria"
         },
         "hover": {
-          "$value": "{primitive.color.neutral.100}",
+          "$value": "{primitive.color.accent.50}",
           "$description": "Acción secundaria con el cursor encima"
+        }
+      },
+      "tonal": {
+        "default": {
+          "$value": "{primitive.color.accent.100}",
+          "$description": "Fondo de la acción de apoyo: el color de marca atenuado"
+        },
+        "hover": {
+          "$value": "{primitive.color.accent.200}",
+          "$description": "Acción de apoyo con el cursor encima"
         }
       },
       "ghost": {
@@ -74,7 +96,7 @@
           "$description": "Fondo de la acción de menor peso: deja ver lo que hay detrás"
         },
         "hover": {
-          "$value": "{primitive.color.neutral.100}",
+          "$value": "{primitive.color.accent.100}",
           "$description": "Acción de menor peso con el cursor encima"
         }
       },

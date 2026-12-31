@@ -6,7 +6,7 @@ Ejecuta una acción: guardar, comprar, eliminar. Para ir a otra página se usa u
 
 | Propiedad | Valores | Por defecto | Para qué sirve |
 | --- | --- | --- | --- |
-| `variant` | `primary`, `secondary`, `ghost`, `destructive` | `primary` | Importancia o riesgo de la acción |
+| `variant` | `primary`, `secondary`, `tonal`, `ghost`, `destructive` | `primary` | Importancia o riesgo de la acción |
 | `size` | `sm`, `md` | `md` | Tamaño |
 | `loading` | `true`, `false` | `false` | La acción está en curso |
 | `disabled` | `true`, `false` | `false` | La acción no está disponible |
@@ -21,7 +21,7 @@ También acepta las propiedades nativas de `<button>`, como `onClick`, `type` o 
 | Estado | Comportamiento |
 | --- | --- |
 | Normal | Fondo, texto y borde de la variante |
-| Hover | Cambia el fondo. En `primary`, `ghost` y `destructive`, también el borde |
+| Hover | Cambia el fondo. En `primary`, `tonal`, `ghost` y `destructive`, también el borde |
 | Foco | Anillo visible al navegar con teclado |
 | Deshabilitado | No responde ni recibe foco |
 | Cargando | Muestra un indicador y conserva el ancho. No responde, pero mantiene el foco |

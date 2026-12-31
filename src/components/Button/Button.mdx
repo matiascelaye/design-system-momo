@@ -13,9 +13,15 @@ import * as ButtonStories from './Button.stories';
 
 ## Variantes
 
+De mayor a menor peso visual:
+
 - **Primary**: la acción más importante. Una sola por pantalla o sección.
-- **Secondary**: acciones alternativas o de menor peso.
-- **Ghost**: acciones de apoyo que no deben competir, como cancelar o acciones dentro de una tabla.
+- **Secondary**: una alternativa importante a la principal, como "Ver detalle" junto a "Agregar al carrito".
+- **Tonal**: acciones de apoyo que tienen que verse, pero sin competir con las anteriores, como "Guardar borrador".
+- **Ghost**: acciones de menor peso o donde hay muchas juntas, como cancelar o las filas de una tabla.
+
+Aparte de esa escala:
+
 - **Destructive**: acciones que borran o no se pueden deshacer. Conviene pedir confirmación.
 
 <Canvas of={ButtonStories.Variants} />

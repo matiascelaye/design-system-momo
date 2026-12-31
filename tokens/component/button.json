@@ -25,12 +25,29 @@
         "disabled": { "$value": "{color.action.disabled}" }
       },
       "text": {
-        "default": { "$value": "{color.text.default}" },
+        "default": { "$value": "{color.text.accent}" },
         "disabled": { "$value": "{color.text.disabled}" }
       },
       "border": {
-        "default": { "$value": "{color.border.strong}" },
-        "hover": { "$value": "{color.border.strong}" },
+        "default": { "$value": "{color.border.accent}" },
+        "hover": { "$value": "{color.border.accent}" },
+        "disabled": { "$value": "{color.border.default}" }
+      }
+    },
+    "tonal": {
+      "$type": "color",
+      "background": {
+        "default": { "$value": "{color.action.tonal.default}" },
+        "hover": { "$value": "{color.action.tonal.hover}" },
+        "disabled": { "$value": "{color.action.disabled}" }
+      },
+      "text": {
+        "default": { "$value": "{color.text.on-tonal}" },
+        "disabled": { "$value": "{color.text.disabled}" }
+      },
+      "border": {
+        "default": { "$value": "{color.action.tonal.default}" },
+        "hover": { "$value": "{color.action.tonal.hover}" },
         "disabled": { "$value": "{color.border.default}" }
       }
     },
@@ -42,7 +59,7 @@
         "disabled": { "$value": "{color.action.ghost.default}" }
       },
       "text": {
-        "default": { "$value": "{color.text.default}" },
+        "default": { "$value": "{color.text.accent}" },
         "disabled": { "$value": "{color.text.disabled}" }
       },
       "border": {
