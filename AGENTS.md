@@ -6,7 +6,7 @@ El código es la fuente de verdad; Storybook lo documenta y Figma lo refleja.
 ## Nunca
 
 - Escribir colores, medidas, radios o tipografías a mano en un componente. Usá tokens.
-- Usar un token primitivo directamente en un componente. Usá uno semántico o de componente.
+- Usar un token primitivo directamente en un componente. Usá de componente.
 - Inventar propiedades, variantes o tokens. Si falta algo, proponelo y esperá aprobación.
 - Editar archivos generados, como `dist/` o el CSS de tokens.
 - Crear un componente distinto para cada tema. El componente es uno; cambian los tokens.
