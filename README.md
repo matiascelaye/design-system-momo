@@ -15,6 +15,12 @@ Design System para e-commerce que cubre dos superficies sobre una base común:
 
 Base del proyecto, tokens y primer componente (Button) listos.
 
+## Storybook publicado
+
+https://matiascelaye.github.io/design-system-momo/
+
+Se actualiza con cada merge a `main`, si pasan todos los controles.
+
 ## Ver en local
 
 Requiere Node 22.12 o superior.
@@ -33,6 +39,15 @@ npm test
 ```
 
 Abre cada historia de Storybook en Chrome, en los dos temas, y revisa comportamiento y accesibilidad. Necesita Google Chrome instalado.
+
+## Controles automáticos
+
+GitHub revisa cada pull request:
+
+- Los tokens respetan los niveles y los archivos generados están al día.
+- Los colores cumplen el contraste WCAG AA.
+- Los componentes no tienen colores ni medidas escritos a mano.
+- Pasan los tipos, las pruebas y los builds.
 
 ## Cambiar un token
 
