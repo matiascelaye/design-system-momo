@@ -13,7 +13,25 @@ Design System para e-commerce que cubre dos superficies sobre una base común:
 
 ## Estado
 
-En planificación. Todavía no hay código para instalar.
+Base del proyecto lista. Todavía no hay tokens ni componentes.
+
+## Ver en local
+
+Requiere Node 22.12 o superior.
+
+```bash
+npm install
+npm run storybook
+```
+
+Storybook se abre en http://localhost:6006.
+
+## Cómo está organizado
+
+- `src/`: componentes, estilos y páginas de documentación
+- `.storybook/`: configuración de Storybook
+- `docs/decisions/`: decisiones importantes y sus motivos
+- `AGENTS.md`: reglas para agentes de IA
 
 ## Referencias
 

@@ -1,0 +1,5 @@
+/* Solo afecta a las páginas de documentación, no a los componentes.
+   Tailwind quita los números de las listas; acá se recuperan. */
+.sbdocs-content ol {
+  list-style: decimal;
+}
