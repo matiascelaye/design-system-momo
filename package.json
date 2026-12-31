@@ -26,7 +26,8 @@
     "build-storybook": "npm run tokens && storybook build",
     "typecheck": "tsc --noEmit",
     "tokens": "node scripts/build-tokens.mjs",
-    "check:contrast": "npm run tokens && node scripts/check-contrast.mjs"
+    "check:contrast": "npm run tokens && node scripts/check-contrast.mjs",
+    "test": "npm run tokens && vitest run"
   },
   "peerDependencies": {
     "react": "^19.0.0",
@@ -36,11 +37,14 @@
     "@fontsource-variable/inter": "^6.0.2",
     "@storybook/addon-a11y": "^11.1.2",
     "@storybook/addon-docs": "^11.1.2",
+    "@storybook/addon-vitest": "^11.1.2",
     "@storybook/react-vite": "^11.1.2",
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
+    "@vitest/browser-playwright": "^5.1.2",
+    "playwright": "^1.66.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remark-gfm": "^4.0.1",
@@ -48,6 +52,7 @@
     "style-dictionary": "^5.8.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",
-    "vite": "^8.4.6"
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   }
 }

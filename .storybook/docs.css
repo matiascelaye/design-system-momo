@@ -26,3 +26,21 @@
   color: var(--momo-color-text-muted);
   font-weight: var(--momo-font-weight-label);
 }
+
+/* Dentro de una página de documentación, el marco se ajusta al contenido. */
+.sbdocs .momo-preview {
+  min-height: 0;
+}
+
+/* Disposición de los ejemplos. */
+.momo-story-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--momo-space-stack-sm);
+}
+
+.momo-story-stack {
+  display: grid;
+  gap: var(--momo-space-stack-md);
+}
