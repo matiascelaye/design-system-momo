@@ -1,8 +1,8 @@
 // Corre dentro de Figma (Plugin API). Suma una variante al Button de los dos temas,
 // copiando otra y cambiando sus colores. No repite las que ya están.
 const FROM = 'secondary';
-const VARIANT = 'ghost';
-const ORDER = ['primary', 'secondary', 'ghost', 'destructive']; // el del contrato
+const VARIANT = 'tonal';
+const ORDER = ['primary', 'secondary', 'tonal', 'ghost', 'destructive']; // el del contrato
 const SIZES = ['md', 'sm'];
 const STATES = ['default', 'hover', 'focus', 'disabled', 'loading'];
 const GAP = 32;

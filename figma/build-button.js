@@ -1,7 +1,7 @@
 // Corre dentro de Figma (Plugin API). Crea el Button de un tema, vinculado a sus variables.
 // Cambiar THEME a 'Admin' para el otro tema. No hace nada si ese Button ya existe.
 const THEME = 'Store';
-const VARIANTS = ['primary', 'secondary', 'ghost', 'destructive'];
+const VARIANTS = ['primary', 'secondary', 'tonal', 'ghost', 'destructive'];
 const SIZES = ['md', 'sm'];
 const STATES = ['default', 'hover', 'focus', 'disabled', 'loading'];
 // Figma admite un solo texto por defecto para todas las variantes: conviene que sea neutro.
@@ -143,7 +143,7 @@ const page_ = [...variables.values()].find((v) => v.name === 'color/background/p
 set.fills = [figma.variables.setBoundVariableForPaint({ type: 'SOLID', color: { r: 1, g: 1, b: 1 } }, 'color', page_)];
 set.description = [
   'Ejecuta una acción: guardar, comprar, eliminar. Para ir a otra página se usa un enlace.',
-  'primary: la acción más importante, una por sección. secondary: acciones alternativas. ghost: acciones de apoyo. destructive: borrar o acciones sin vuelta atrás.',
+  'primary: la acción más importante, una por sección. secondary: una alternativa importante. tonal: acciones de apoyo. ghost: menor peso, como cancelar. destructive: borrar o acciones sin vuelta atrás.',
   'state es solo de Figma. En código, disabled y loading son propiedades; hover y focus ocurren solos.',
   'Fuente de verdad: src/components/Button en el repositorio design-system-momo.',
 ].join('\n');
