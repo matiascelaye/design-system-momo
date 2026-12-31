@@ -3,11 +3,12 @@ import { expect, fn, userEvent } from 'storybook/test';
 import tokens from '../../styles/tokens.json';
 import { Button, type ButtonSize, type ButtonVariant } from './Button';
 
-const variants: ButtonVariant[] = ['primary', 'secondary', 'destructive'];
+const variants: ButtonVariant[] = ['primary', 'secondary', 'ghost', 'destructive'];
 const sizes: ButtonSize[] = ['md', 'sm'];
 const labels: Record<ButtonVariant, string> = {
   primary: 'Agregar al carrito',
   secondary: 'Ver detalle',
+  ghost: 'Cancelar',
   destructive: 'Eliminar producto',
 };
 

@@ -35,6 +35,7 @@
   --momo-primitive-color-red-800: #8B1F23;
   --momo-primitive-color-red-900: #742023;
   --momo-primitive-color-red-950: #3F0C0E;
+  --momo-primitive-color-transparent: #00000000;
   --momo-primitive-space-4: 0.25rem;
   --momo-primitive-space-6: 0.375rem;
   --momo-primitive-space-8: 0.5rem;
@@ -94,6 +95,8 @@
   --momo-color-action-primary-hover: var(--momo-primitive-color-accent-700);
   --momo-color-action-secondary-default: var(--momo-primitive-color-neutral-0);
   --momo-color-action-secondary-hover: var(--momo-primitive-color-neutral-100);
+  --momo-color-action-ghost-default: var(--momo-primitive-color-transparent);
+  --momo-color-action-ghost-hover: var(--momo-primitive-color-neutral-100);
   --momo-color-action-danger-default: var(--momo-primitive-color-red-600);
   --momo-color-action-danger-hover: var(--momo-primitive-color-red-700);
   --momo-color-action-disabled: var(--momo-primitive-color-neutral-100);
@@ -141,6 +144,14 @@
   --momo-button-secondary-border-default: var(--momo-color-border-strong);
   --momo-button-secondary-border-hover: var(--momo-color-border-strong);
   --momo-button-secondary-border-disabled: var(--momo-color-border-default);
+  --momo-button-ghost-background-default: var(--momo-color-action-ghost-default);
+  --momo-button-ghost-background-hover: var(--momo-color-action-ghost-hover);
+  --momo-button-ghost-background-disabled: var(--momo-color-action-ghost-default);
+  --momo-button-ghost-text-default: var(--momo-color-text-default);
+  --momo-button-ghost-text-disabled: var(--momo-color-text-disabled);
+  --momo-button-ghost-border-default: var(--momo-color-action-ghost-default);
+  --momo-button-ghost-border-hover: var(--momo-color-action-ghost-hover);
+  --momo-button-ghost-border-disabled: var(--momo-color-action-ghost-default);
   --momo-button-destructive-background-default: var(--momo-color-action-danger-default);
   --momo-button-destructive-background-hover: var(--momo-color-action-danger-hover);
   --momo-button-destructive-background-disabled: var(--momo-color-action-disabled);
@@ -183,6 +194,8 @@
   --momo-color-action-primary-hover: var(--momo-primitive-color-accent-700);
   --momo-color-action-secondary-default: var(--momo-primitive-color-neutral-0);
   --momo-color-action-secondary-hover: var(--momo-primitive-color-neutral-100);
+  --momo-color-action-ghost-default: var(--momo-primitive-color-transparent);
+  --momo-color-action-ghost-hover: var(--momo-primitive-color-neutral-100);
   --momo-color-action-danger-default: var(--momo-primitive-color-red-600);
   --momo-color-action-danger-hover: var(--momo-primitive-color-red-700);
   --momo-color-action-disabled: var(--momo-primitive-color-neutral-100);
@@ -230,6 +243,14 @@
   --momo-button-secondary-border-default: var(--momo-color-border-strong);
   --momo-button-secondary-border-hover: var(--momo-color-border-strong);
   --momo-button-secondary-border-disabled: var(--momo-color-border-default);
+  --momo-button-ghost-background-default: var(--momo-color-action-ghost-default);
+  --momo-button-ghost-background-hover: var(--momo-color-action-ghost-hover);
+  --momo-button-ghost-background-disabled: var(--momo-color-action-ghost-default);
+  --momo-button-ghost-text-default: var(--momo-color-text-default);
+  --momo-button-ghost-text-disabled: var(--momo-color-text-disabled);
+  --momo-button-ghost-border-default: var(--momo-color-action-ghost-default);
+  --momo-button-ghost-border-hover: var(--momo-color-action-ghost-hover);
+  --momo-button-ghost-border-disabled: var(--momo-color-action-ghost-default);
   --momo-button-destructive-background-default: var(--momo-color-action-danger-default);
   --momo-button-destructive-background-hover: var(--momo-color-action-danger-hover);
   --momo-button-destructive-background-disabled: var(--momo-color-action-disabled);

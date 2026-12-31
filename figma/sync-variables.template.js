@@ -25,14 +25,14 @@ const scopesFor = (level, name) => {
 };
 const parse = (type, value) => {
   if (type !== 'COLOR') return value;
-  const [r, g, b] = [1, 3, 5].map((i) => parseInt(value.slice(i, i + 2), 16) / 255);
-  return { r, g, b, a: 1 };
+  const [r, g, b, a] = [1, 3, 5, 7].map((i) => parseInt(value.slice(i, i + 2) || 'ff', 16) / 255);
+  return { r, g, b, a };
 };
 const same = (a, b) =>
   a && b && typeof a === 'object'
     ? a.type === 'VARIABLE_ALIAS' || b.type === 'VARIABLE_ALIAS'
       ? a.id === b.id
-      : ['r', 'g', 'b'].every((k) => Math.abs(a[k] - b[k]) < 0.001)
+      : ['r', 'g', 'b', 'a'].every((k) => Math.abs(a[k] - b[k]) < 0.001)
     : a === b;
 
 const collections = await figma.variables.getLocalVariableCollectionsAsync();
@@ -85,8 +85,9 @@ for (const [collectionName, groups] of Object.entries(DATA)) {
   }
   if (collectionName === 'Primitives') primitives = byName;
   for (const name of byName.keys()) {
-    if (!expected.has(name)) report.onlyInFigma.push(`${collectionName}/${name}`);
+    if (!PARTIAL && !expected.has(name)) report.onlyInFigma.push(`${collectionName}/${name}`);
   }
   report.totals[collectionName] = byName.size;
 }
+if (PARTIAL) report.onlyInFigma = REMOVED;
 return report;

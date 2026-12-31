@@ -6,3 +6,4 @@ storybook-static/
 .env.*
 !.env.example
 *.log
+figma/sync-changes.js
